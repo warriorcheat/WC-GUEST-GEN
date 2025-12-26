@@ -1,0 +1,10 @@
+Flask==2.3.3
+requests>=2.31.0
+pycryptodome>=3.18.0
+urllib3>=2.0.3
+protobuf>=4.24.0
+protobuf-decoder>=0.2.0
+
+# Telegram Bot
+python-telegram-bot>=20.7,<21.0
+python-dotenv>=1.0.0
